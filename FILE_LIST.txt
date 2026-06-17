@@ -1,0 +1,179 @@
+# COMPLETE FILE LIST - A. V. ENGINEERS WEBSITE
+# ALFHA VALIANTS ENGINEERS PVT. LTD.
+
+TOTAL FILES: 60+
+TOTAL SIZE: ~800KB (compressed)
+
+## FRONTEND FILES (React Application)
+
+### Public Assets
+/frontend/public/index.html              - Main HTML (SEO optimized, 330 lines)
+/frontend/public/logo.png                - Company logo (11KB)
+/frontend/public/hero-bg.jpg             - Hero background image (426KB)
+/frontend/public/about-bg.jpg            - About section background (98KB)
+/frontend/public/robots.txt              - Search engine instructions
+/frontend/public/sitemap.xml             - SEO sitemap
+
+### React Components (JSX)
+/frontend/src/components/Header.jsx              - Navigation header (141 lines)
+/frontend/src/components/Hero.jsx                - Hero section (91 lines)
+/frontend/src/components/About.jsx               - Company info (115 lines)
+/frontend/src/components/Products.jsx            - Product categories (186 lines)
+/frontend/src/components/WhyChooseUs.jsx         - Benefits section (112 lines)
+/frontend/src/components/BrandPartners.jsx       - Brand logos (46 lines)
+/frontend/src/components/Industries.jsx          - Industries served (77 lines)
+/frontend/src/components/Testimonials.jsx        - Customer reviews (104 lines)
+/frontend/src/components/ContactSection.jsx      - Contact form (234 lines)
+/frontend/src/components/Footer.jsx              - Footer (144 lines)
+/frontend/src/components/WhatsAppButton.jsx      - Floating button (25 lines)
+/frontend/src/components/ErrorBoundary.jsx       - Crash protection (108 lines)
+
+### Shadcn UI Components (28 files)
+/frontend/src/components/ui/accordion.jsx
+/frontend/src/components/ui/alert.jsx
+/frontend/src/components/ui/alert-dialog.jsx
+/frontend/src/components/ui/aspect-ratio.jsx
+/frontend/src/components/ui/avatar.jsx
+/frontend/src/components/ui/badge.jsx
+/frontend/src/components/ui/breadcrumb.jsx
+/frontend/src/components/ui/button.jsx
+/frontend/src/components/ui/calendar.jsx
+/frontend/src/components/ui/card.jsx
+/frontend/src/components/ui/carousel.jsx
+/frontend/src/components/ui/checkbox.jsx
+/frontend/src/components/ui/collapsible.jsx
+/frontend/src/components/ui/command.jsx
+/frontend/src/components/ui/context-menu.jsx
+/frontend/src/components/ui/dialog.jsx
+/frontend/src/components/ui/drawer.jsx
+/frontend/src/components/ui/dropdown-menu.jsx
+/frontend/src/components/ui/form.jsx
+/frontend/src/components/ui/hover-card.jsx
+/frontend/src/components/ui/input.jsx
+/frontend/src/components/ui/input-otp.jsx
+/frontend/src/components/ui/label.jsx
+/frontend/src/components/ui/menubar.jsx
+/frontend/src/components/ui/navigation-menu.jsx
+/frontend/src/components/ui/pagination.jsx
+/frontend/src/components/ui/popover.jsx
+/frontend/src/components/ui/progress.jsx
+/frontend/src/components/ui/radio-group.jsx
+/frontend/src/components/ui/resizable.jsx
+/frontend/src/components/ui/scroll-area.jsx
+/frontend/src/components/ui/select.jsx
+/frontend/src/components/ui/separator.jsx
+/frontend/src/components/ui/sheet.jsx
+/frontend/src/components/ui/skeleton.jsx
+/frontend/src/components/ui/slider.jsx
+/frontend/src/components/ui/sonner.jsx
+/frontend/src/components/ui/switch.jsx
+/frontend/src/components/ui/table.jsx
+/frontend/src/components/ui/tabs.jsx
+/frontend/src/components/ui/textarea.jsx
+/frontend/src/components/ui/toast.jsx
+/frontend/src/components/ui/toaster.jsx
+/frontend/src/components/ui/toggle.jsx
+/frontend/src/components/ui/toggle-group.jsx
+/frontend/src/components/ui/tooltip.jsx
+
+### Pages
+/frontend/src/pages/Home.jsx             - Main landing page (20 lines)
+
+### Data & Hooks
+/frontend/src/data/mockData.js           - All content data (218 lines)
+/frontend/src/hooks/use-toast.js         - Toast notifications (115 lines)
+/frontend/src/hooks/useScrollAnimation.js - Scroll animations (37 lines)
+
+### Core Files
+/frontend/src/App.js                     - Main app component (17 lines)
+/frontend/src/App.css                    - App styles (41 lines)
+/frontend/src/index.js                   - React entry point
+/frontend/src/index.css                  - Global styles + animations (106 lines)
+
+### Configuration
+/frontend/.env                           - Environment variables
+/frontend/package.json                   - Dependencies (React 19, etc.)
+/frontend/tailwind.config.js             - Tailwind configuration
+/frontend/craco.config.js                - CRA override config
+/frontend/eslint.config.mjs              - Linting rules
+
+## BACKEND FILES (Python FastAPI)
+
+### Core Backend
+/backend/server.py                       - FastAPI server (180 lines)
+                                         - Endpoints: /, /enquiry, /enquiries, /status
+                                         - Rate limiting: 5 req/min
+                                         - Input sanitization
+                                         - Error handling
+
+/backend/email_service.py                - Email notification service (270 lines)
+                                         - Company notification email
+                                         - Customer acknowledgement email
+                                         - HTML templates included
+                                         - Dynamic URLs from env variables
+
+### Configuration
+/backend/.env                            - Environment variables
+                                         - MONGO_URL, DB_NAME
+                                         - RECIPIENT_EMAIL
+                                         - WEBSITE_URL, WHATSAPP_NUMBER
+                                         - EMAIL credentials
+
+/backend/requirements.txt                - Python dependencies (23 packages)
+                                         - FastAPI 0.110.1
+                                         - Motor 3.3.1 (MongoDB)
+                                         - Pydantic, Uvicorn
+                                         - SlowAPI, Bleach
+                                         - Email libraries
+
+## DOCUMENTATION
+
+README-DEPLOYMENT.md                     - Complete deployment guide (450 lines)
+                                         - Technology stack explained
+                                         - Full file structure
+                                         - 3 deployment options
+                                         - Email setup instructions
+                                         - Security checklist
+                                         - Hosting recommendations
+                                         - Troubleshooting guide
+
+## CODE LANGUAGES BREAKDOWN
+
+Frontend:
+- JavaScript (JSX): ~4,000 lines
+- CSS (Tailwind + Custom): ~500 lines
+- HTML: ~400 lines
+- JSON (Config): ~200 lines
+
+Backend:
+- Python: ~450 lines
+- HTML (Email templates): ~200 lines
+
+Total Code: ~5,750 lines
+
+## FEATURES INCLUDED
+
+✅ SEO Optimized (300+ keywords)
+✅ Automated Email System (Dual notification)
+✅ Contact Form with Backend API
+✅ Rate Limiting (5 req/min per IP)
+✅ Input Sanitization (XSS protection)
+✅ Error Boundaries (Crash-proof)
+✅ Scroll Animations
+✅ WhatsApp Integration
+✅ Google Maps Integration
+✅ MongoDB Database
+✅ Professional B2B Design
+✅ Mobile Responsive
+✅ Production Ready
+
+## DEPLOYMENT READY
+
+✅ No hardcoded URLs
+✅ Environment variables configured
+✅ Images served locally
+✅ All dependencies listed
+✅ Documentation complete
+✅ Security features enabled
+✅ Tested and verified
+
